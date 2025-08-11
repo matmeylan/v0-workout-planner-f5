@@ -1,4 +1,4 @@
-import {Dumbbell, Heart, Zap, Video} from "lucide-react";
+import {Dumbbell, Heart, Video, Zap} from "lucide-react";
 
 export interface Week {
   title: string;
@@ -500,71 +500,71 @@ export const workoutData: Record<number, Week> = {
     ],
   },
   7: {
-      title: 'Semaine 7',
-      description: 'Persistence et continuité',
-      startDate: new Date(2025, 6, 23),
-      endDate: new Date(2025, 6, 29),
-      sessions: [
-        {
-          type: 'Endurance',
-          icon: Heart,
-          color: 'bg-green-500',
-          exercises: [
-            {
-              name: 'Footing vallonné (Zone 2)',
-              duration: '60 min',
-              description: 'Sortie longue avec un peu de dénivelé, rythme conversationnel',
-            },
-          ],
-        },
-        {
-          type: 'Seuil',
-          icon: Zap,
-          color: 'bg-orange-500',
-          exercises: [
-            {
-              name: 'Échauffement',
-              duration: '10 min',
-              description: 'Footing',
-            },
-            {
-              type: 'intervals',
-              name: 'Intervales 2/3',
-              duration: '6 répétitions',
-              description: 'Effort long, récupération active',
-              intervals: {
-                hard: {
-                  duration: '2 min',
-                  description: 'Course en zone 4-5, maintien d’un tempo intense',
-                },
-                easy: {
-                  duration: '3 min',
-                  description: 'Marche ou footing léger',
-                },
+    title: 'Semaine 7',
+    description: 'Persistence et continuité',
+    startDate: new Date(2025, 6, 23),
+    endDate: new Date(2025, 6, 29),
+    sessions: [
+      {
+        type: 'Endurance',
+        icon: Heart,
+        color: 'bg-green-500',
+        exercises: [
+          {
+            name: 'Footing vallonné (Zone 2)',
+            duration: '60 min',
+            description: 'Sortie longue avec un peu de dénivelé, rythme conversationnel',
+          },
+        ],
+      },
+      {
+        type: 'Seuil',
+        icon: Zap,
+        color: 'bg-orange-500',
+        exercises: [
+          {
+            name: 'Échauffement',
+            duration: '10 min',
+            description: 'Footing',
+          },
+          {
+            type: 'intervals',
+            name: 'Intervales 2/3',
+            duration: '6 répétitions',
+            description: 'Effort long, récupération active',
+            intervals: {
+              hard: {
+                duration: '2 min',
+                description: 'Course en zone 4-5, maintien d’un tempo intense',
+              },
+              easy: {
+                duration: '3 min',
+                description: 'Marche ou footing léger',
               },
             },
-            {
-              name: 'Retour au calme',
-              duration: '10 min',
-              description: 'Marche + respiration contrôlée',
-            },
-          ],
-        },
-        {
-          type: "Renforcement",
-          icon: Video,
-          color: "bg-red-500",
-          exercises: [
-            {
-              type: "youtube",
-              name: "Séance renforcement membres inf.",
-              duration: "25 min",
-              videoUrl: "https://www.youtube.com/watch?v=B36I0vT-OnE",
-            },
-          ],
-        },
-      ],
-    },
+          },
+          {
+            name: 'Retour au calme',
+            duration: '10 min',
+            description: 'Marche + respiration contrôlée',
+          },
+        ],
+      },
+      {
+        type: "Renforcement",
+        icon: Video,
+        color: "bg-red-500",
+        exercises: [
+          {
+            type: "youtube",
+            name: "Séance renforcement membres inf.",
+            duration: "25 min",
+            videoUrl: "https://www.youtube.com/watch?v=B36I0vT-OnE",
+          },
+        ],
+      },
+    ],
+  },
   8: {
     title: 'Semaine 8',
     description: 'Consolidation du travail aérobie et explosif',
@@ -654,5 +654,184 @@ export const workoutData: Record<number, Week> = {
         ],
       },
     ],
+  },
+  9: {
+    title: "Semaine 9",
+    description: "Intensité et endurance accrue",
+    startDate: new Date("2025-08-06T00:00:00Z"),
+    endDate: new Date("2025-08-12T00:00:00Z"),
+    sessions: [
+      {
+        type: "Endurance",
+        icon: Heart,
+        color: "bg-green-500",
+        exercises: [
+          {
+            name: "Footing vallonné soutenu (Zone 2-3)",
+            duration: "65 min",
+            description: "Sortie plus longue que d’habitude, rythme fluide, quelques relances en montée"
+          }
+        ]
+      },
+      {
+        type: "Seuil",
+        icon: Zap,
+        color: "bg-orange-500",
+        exercises: [
+          {
+            name: "Échauffement progressif",
+            duration: "12 min",
+            description: "Footing + exercices de gammes athlétiques"
+          },
+          {
+            type: "intervals",
+            name: "Intervalles 2/1",
+            duration: "6 répétitions",
+            description: "Travail au-dessus du seuil avec récupération courte",
+            intervals: {
+              hard: {
+                duration: "2 min",
+                description: "Course intense (zone 4-5), régulier et contrôlé"
+              },
+              easy: {
+                duration: "1 min",
+                description: "Footing léger actif"
+              }
+            }
+          },
+          {
+            name: "Retour au calme",
+            duration: "8 min",
+            description: "Marche + étirements dynamiques"
+          }
+        ]
+      },
+      {
+        type: "Renforcement",
+        icon: Dumbbell,
+        color: "bg-purple-500",
+        exercises: [
+          {
+            name: "Activation dynamique",
+            duration: "8 min",
+            description: "Squats dynamiques, fentes marchées, high knees"
+          },
+          {
+            type: "tabata",
+            name: "Plyométrie avancée",
+            duration: "4 tours",
+            rest: "1min30 récup",
+            details: [
+              "30s box jumps hauts ou squat jumps",
+              "30s fentes sautées",
+              "30s burpees avec saut haut",
+              "30s mountain climbers explosifs"
+            ]
+          },
+          {
+            type: "tabata",
+            name: "Core dynamique",
+            duration: "3 tours",
+            rest: "1min récup",
+            details: [
+              "30s gainage latéral avec hanche qui monte/descend (droite)",
+              "30s gainage latéral avec hanche qui monte/descend (gauche)",
+              "30s hollow rocks",
+              "30s planche avec déplacement latéral"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  10: {
+    title: "Semaine 10",
+    description: "Dernière semaine – intensité maximale et affûtage final",
+    startDate: new Date("2025-08-13T00:00:00Z"),
+    endDate: new Date("2025-08-19T00:00:00Z"),
+    sessions: [
+      {
+        type: "Endurance",
+        icon: Heart,
+        color: "bg-green-500",
+        exercises: [
+          {
+            name: "Footing actif (Zone 2)",
+            duration: "55 min",
+            description: "Course en aisance respiratoire avec 6 accélérations de 20s"
+          }
+        ]
+      },
+      {
+        type: "Seuil",
+        icon: "Zap",
+        color: "bg-orange-500",
+        exercises: [
+          {
+            name: "Échauffement complet",
+            duration: "12 min",
+            description: "Footing progressif + éducatifs de course"
+          },
+          {
+            type: "intervals",
+            name: "Fractionné court 30/30",
+            duration: "2 blocs de 8 répétitions",
+            description: "Effort très intense suivi de récup égale, récupération plus longue entre les blocs",
+            intervals: {
+              hard: {
+                duration: "30 s",
+                description: "Sprint ou course en zone 5"
+              },
+              easy: {
+                duration: "30 s",
+                description: "Course lente ou marche active"
+              },
+              rest: "3 min entre les blocs"
+            }
+          },
+          {
+            name: "Retour au calme",
+            duration: "8 min",
+            description: "Marche + respiration profonde"
+          }
+        ]
+      },
+      {
+        type: "Renforcement",
+        icon: Dumbbell,
+        color: "bg-purple-500",
+        exercises: [
+          {
+            name: "Activation dynamique",
+            duration: "6 min",
+            description: "Mobilité et échauffement articulaire"
+          },
+          {
+            type: "tabata",
+            name: "Explosivité finale",
+            duration: "4 tours",
+            rest: "1min récup",
+            details: [
+              "30s squats sautés",
+              "30s burpees",
+              "30s fentes sautées",
+              "30s planche dynamique avec genoux poitrine"
+            ]
+          },
+          {
+            type: "tabata",
+            name: "Core & gainage",
+            duration: "3 tours",
+            rest: "1min récup",
+            details: [
+              "30s gainage latéral (droite)",
+              "30s gainage latéral (gauche)",
+              "30s hollow hold",
+              "30s pont fessier une jambe"
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
